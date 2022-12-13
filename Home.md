@@ -20,8 +20,8 @@ Welcome to the New-Dawn-Project wiki!
 [collinj.c.williams@gmail.com](collinj.c.williams@gmail.com)
 
 <dive align="left">
-              <a href="htttps://www.youtube.com/watch?v=Z-vZuBXoCmk">
-                           <img src="https://img.youtube.com/vi/Z-vZuBXoCmk/o.jpg"style="width:100%;">
+              <a href="htttps://www.youtube.com/watch?v=x4gbWMCN9JU">
+                           <img src="https://img.youtube.com/vi/x4gbWMCN9JU/o.jpg"style="width:100%;">
               </a>
 </div>
 
